@@ -1245,7 +1245,7 @@ pact-eco replay --trace fixtures/mock_isf_trace.jsonl
 | G13 | 当前 design 有系统 bias | 校准后 residual 中心改善 | M5 |
 | G14 | Stopped run 无最终 label | `censored=true` | M4 |
 | G15 | DMSA capability 缺失 | 降级或 abstain | M1/M7 |
-| G16 | 已有 clean incumbent | 停止低价值新 run | M3/M4 |
+| G16 | 已有 clean incumbent | 停止低价值新 run | M3 |
 | G17 | 无 clean incumbent | 概率 Stop 更保守 | M3/M4 |
 | G18 | 预测 clean 但 signoff 失败 | Verifier 拒绝并回滚 | M2 |
 | G19 | 历史指标口径不同 | 硬过滤，不进入训练 | M5 |
@@ -1709,6 +1709,7 @@ pact-eco explain --run runs/<run_id> --trial <trial_id>
 
 # 对当前或历史故障生成可执行诊断
 pact-eco diagnose --run runs/<run_id>
+pact-eco diagnose --event <event_id>
 
 # 从安全 checkpoint 恢复；自动先检查孤儿进程、lease 和 disk
 pact-eco resume --run runs/<run_id>
@@ -1797,7 +1798,7 @@ schema_version: "2.1"
 override_id: "ovr_20261224_001"
 author: "engineer_a"
 reason: "Current design buffer estimates are consistently optimistic in congested region R7."
-evidence: ["trial_002"]
+evidence: ["trial_002", "trial_003"]
 scope:
   type: "region"
   design_id: "block_a"
