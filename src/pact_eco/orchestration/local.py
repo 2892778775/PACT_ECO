@@ -351,7 +351,7 @@ class LocalOrchestrator:
                 diagnostic(
                     "PACT-STATE-008",
                     f"Unknown flow job {job_id}; reconciliation is required.",
-                    evidence={"job_id": handle.job_id},
+                    recommended_actions=["Recover from persisted request and receipt records."],
                     owner="platform",
                 )
             )
@@ -364,7 +364,7 @@ class LocalOrchestrator:
                 diagnostic(
                     "PACT-STATE-009",
                     "Cannot execute an unknown-terminal flow; reconcile before retry.",
-                    evidence={"job_id": handle.job_id},
+                    evidence={"job_id": job.handle.job_id},
                     owner="platform",
                 )
             )
@@ -375,7 +375,7 @@ class LocalOrchestrator:
                 diagnostic(
                     "PACT-STATE-015",
                     f"Cannot execute from terminal status {job.handle.status}.",
-                    evidence={"job_id": handle.job_id},
+                    evidence={"job_id": job.handle.job_id},
                     owner="platform",
                 )
             )

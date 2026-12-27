@@ -54,6 +54,7 @@ def sanitize_data(value: Any) -> tuple[Any, int]:
         count = 0
         for item in value:
             sanitized, child_count = sanitize_data(item)
+            items.append(sanitized)
             count += child_count
         return items, count
     if isinstance(value, str):
