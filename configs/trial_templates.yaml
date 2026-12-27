@@ -1,0 +1,127 @@
+schema_version: "2.2"
+templates:
+  - schema_version: "2.2"
+    template_id: "vt_low_disruption"
+    template_version: "1.0.0"
+    action_type: "vt_swap"
+    risk_class: "A"
+    old_new_cell_compatible: true
+    same_footprint: true
+    same_pin_geometry: true
+    default_effects: {setup: 90.0, hold: -5.0}
+    scenario_effects:
+      func_ss: {setup: 95.0, hold: -8.0}
+      func_ff: {setup: 30.0, hold: -5.0}
+    costs:
+      area_increase_pct: 0.0
+      leakage_power_increase_pct: 0.4
+      dynamic_power_increase_pct: 0.1
+      total_power_increase_pct: 0.3
+      new_nets: 0
+      displacement_um: 0.0
+      reroute_estimate_um: 0.0
+      buffer_count: 0
+    implementation_failure_prior: 0.01
+    physical_risk: 0.02
+    prediction_uncertainty_ps: 8.0
+    allowed_rescue_usage: true
+  - schema_version: "2.2"
+    template_id: "sizing_equivalent"
+    template_version: "1.0.0"
+    action_type: "sizing"
+    risk_class: "B"
+    old_new_cell_compatible: true
+    same_footprint: true
+    same_pin_geometry: true
+    default_effects: {setup: 65.0, hold: -3.0}
+    scenario_effects:
+      func_ss: {setup: 70.0, hold: -3.0}
+      func_ff: {setup: 25.0, hold: -3.0}
+    costs:
+      area_increase_pct: 0.3
+      leakage_power_increase_pct: 0.5
+      dynamic_power_increase_pct: 0.4
+      total_power_increase_pct: 0.6
+      new_nets: 0
+      displacement_um: 1.0
+      reroute_estimate_um: 1.5
+      buffer_count: 0
+    implementation_failure_prior: 0.04
+    physical_risk: 0.15
+    prediction_uncertainty_ps: 7.0
+    allowed_rescue_usage: true
+  - schema_version: "2.2"
+    template_id: "buffer_long_net"
+    template_version: "1.0.0"
+    action_type: "buffer_insertion"
+    risk_class: "E"
+    old_new_cell_compatible: true
+    same_footprint: false
+    same_pin_geometry: false
+    default_effects: {setup: 100.0, hold: -8.0}
+    scenario_effects:
+      func_ss: {setup: 120.0, hold: -10.0}
+      func_ff: {setup: 50.0, hold: -6.0}
+    costs:
+      area_increase_pct: 1.0
+      leakage_power_increase_pct: 0.6
+      dynamic_power_increase_pct: 1.0
+      total_power_increase_pct: 1.2
+      new_nets: 2
+      displacement_um: 4.0
+      reroute_estimate_um: 12.0
+      buffer_count: 1
+    implementation_failure_prior: 0.12
+    physical_risk: 0.32
+    prediction_uncertainty_ps: 12.0
+    allowed_rescue_usage: false
+  - schema_version: "2.2"
+    template_id: "delay_hold_low_cost"
+    template_version: "1.0.0"
+    action_type: "delay_insertion"
+    risk_class: "E"
+    old_new_cell_compatible: true
+    same_footprint: false
+    same_pin_geometry: false
+    default_effects: {setup: -3.0, hold: 25.0}
+    scenario_effects:
+      func_ss: {setup: -5.0, hold: 35.0}
+      func_ff: {setup: -2.0, hold: 25.0}
+    costs:
+      area_increase_pct: 0.1
+      leakage_power_increase_pct: 0.05
+      dynamic_power_increase_pct: 0.05
+      total_power_increase_pct: 0.1
+      new_nets: 1
+      displacement_um: 0.5
+      reroute_estimate_um: 2.0
+      buffer_count: 1
+    implementation_failure_prior: 0.05
+    physical_risk: 0.1
+    prediction_uncertainty_ps: 4.0
+    allowed_rescue_usage: false
+  - schema_version: "2.2"
+    template_id: "slow_cell_hold"
+    template_version: "1.0.0"
+    action_type: "slow_cell"
+    risk_class: "B"
+    old_new_cell_compatible: true
+    same_footprint: true
+    same_pin_geometry: true
+    default_effects: {setup: -2.0, hold: 20.0}
+    scenario_effects:
+      func_ss: {setup: -2.0, hold: 25.0}
+      func_ff: {setup: -1.0, hold: 18.0}
+    costs:
+      area_increase_pct: 0.0
+      leakage_power_increase_pct: 0.0
+      dynamic_power_increase_pct: 0.0
+      total_power_increase_pct: 0.0
+      new_nets: 0
+      displacement_um: 0.0
+      reroute_estimate_um: 0.0
+      buffer_count: 0
+    implementation_failure_prior: 0.02
+    physical_risk: 0.03
+    prediction_uncertainty_ps: 3.0
+    allowed_rescue_usage: true

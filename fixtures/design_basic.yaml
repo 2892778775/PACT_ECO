@@ -1,0 +1,56 @@
+schema_version: "2.2"
+design_id: "synthetic_basic"
+synthetic: true
+units: {time: "ps", area: "um2", power: "mW", length: "um"}
+scenarios:
+  - {scenario_id: "func_ss", mode: "func", corner: "ss", active: true, si_enabled: true, variation_enabled: true, pba_enabled: true}
+  - {scenario_id: "func_ff", mode: "func", corner: "ff", active: true, si_enabled: true, variation_enabled: true, pba_enabled: true}
+baseline:
+  baseline_id: "baseline_basic_v1"
+  synthetic: true
+  area_um2: 1000.0
+  total_power_mw: 20.0
+  leakage_power_mw: 4.0
+  drc_violations: {}
+capabilities:
+  fix_eco_timing: true
+  fix_eco_drc_types: ["max_transition", "max_capacitance", "max_fanout"]
+  fix_eco_power: true
+  setup_hold_margin: true
+  power_aware_options: ["leakage", "total"]
+  physical_modes: ["congestion_aware"]
+  pba_modes: ["path"]
+  si_support: true
+  clock_eco_support: false
+  load_cell_support: true
+  licenses: ["mock"]
+excluded_regions: []
+clock_skew_abstain_threshold: 0.5
+endpoints:
+  - endpoint_id: "ep_001"
+    shared_group: "driver_001"
+    region: "R1"
+    scenario_slacks:
+      func_ss: {setup: -80.0, hold: 40.0}
+      func_ff: {setup: 20.0, hold: 40.0}
+    root_cause: {cell_delay: 0.55, net_delay: 0.25, input_slew: 0.10, clock_skew: 0.05, si_delta: 0.05}
+    physical: {congestion: 0.4, available_site: 0.7, displacement_risk: 0.2}
+  - endpoint_id: "ep_002"
+    shared_group: "driver_002"
+    region: "R2"
+    scenario_slacks:
+      func_ss: {setup: 15.0, hold: 60.0}
+      func_ff: {setup: 30.0, hold: 50.0}
+    root_cause: {cell_delay: 0.35, net_delay: 0.30, input_slew: 0.15, clock_skew: 0.10, si_delta: 0.10}
+    physical: {congestion: 0.3, available_site: 0.8, displacement_risk: 0.1}
+  - endpoint_id: "ep_003"
+    shared_group: "driver_003"
+    region: "R3"
+    scenario_slacks:
+      func_ss: {setup: 80.0, hold: 100.0}
+      func_ff: {setup: 90.0, hold: 90.0}
+    root_cause: {cell_delay: 0.20, net_delay: 0.45, input_slew: 0.20, clock_skew: 0.05, si_delta: 0.10}
+    physical: {congestion: 0.2, available_site: 0.9, displacement_risk: 0.1}
+mock_truth:
+  hidden_signoff_slacks: {ep_001: {func_ss: {setup: 8.0, hold: 31.0}}}
+  implementation_residual_ps: 1.25

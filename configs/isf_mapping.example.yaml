@@ -1,0 +1,54 @@
+schema_version: "2.2"
+mapping_id: isf-company-private-example
+adapter_api_version: "1.0"
+environment: local_example
+synthetic: true
+secret_ref: UNCONFIGURED
+allow_network: false
+tool_versions:
+  company_eda: UNCONFIGURED
+license_metrics:
+  eda_license: UNCONFIGURED
+metric_definitions:
+  setup_wns_ps: UNCONFIGURED
+  hold_wns_ps: UNCONFIGURED
+  area_um2: UNCONFIGURED
+  total_power_mw: UNCONFIGURED
+  leakage_power_mw: UNCONFIGURED
+  new_drc_violations: UNCONFIGURED
+  change_set_fidelity_violation: UNCONFIGURED
+resource_costs:
+  cpu_hours: UNCONFIGURED
+  wall_minutes: UNCONFIGURED
+  disk_gb: UNCONFIGURED
+  real_licenses: UNCONFIGURED
+stage_map:
+  ECO_APPLY: UNCONFIGURED
+  LEGALIZE: UNCONFIGURED
+  ROUTE: UNCONFIGURED
+  EXTRACT: UNCONFIGURED
+  SIGNOFF: UNCONFIGURED
+artifact:
+  backend: UNCONFIGURED
+  retention: UNCONFIGURED
+  cleanup: UNCONFIGURED
+  process_ownership: UNCONFIGURED
+  hash_verification: UNCONFIGURED
+recovery:
+  cancel: UNCONFIGURED
+  resume: UNCONFIGURED
+  release: UNCONFIGURED
+  reconciliation: UNCONFIGURED
+exception_map:
+  tool_execution: UNCONFIGURED
+  timeout: UNCONFIGURED
+  license_unavailable: UNCONFIGURED
+  artifact_integrity: UNCONFIGURED
+  terminal_unknown: UNCONFIGURED
+design_manifest:
+  design_id: UNCONFIGURED
+  baseline: UNCONFIGURED
+  scenarios: UNCONFIGURED
+  endpoints: UNCONFIGURED
+  signoff: UNCONFIGURED
+  redaction_policy: UNCONFIGURED

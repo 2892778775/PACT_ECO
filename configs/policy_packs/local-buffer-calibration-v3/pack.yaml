@@ -1,0 +1,18 @@
+checksum: 31aba5b9fc0b666c299decd76faf543fb8f4801ae409e350d0b71302b5f6e9ce
+compatibility:
+  contract_schema: 2.0+
+  requires_capabilities: []
+contents:
+  action_templates: templates.yaml
+  residual_priors: residuals.yaml
+  stopping_policy: stopping.yaml
+min_platform_version: 2.2.0
+pack_id: local-buffer-calibration-v3
+pack_version: 3.0.0
+parent_version: 1.0.0
+rollback_to: 1.0.0
+rollout:
+  apply_to: new_trials_only
+  canary_trials: 1
+  mode: canary
+schema_version: '2.2'

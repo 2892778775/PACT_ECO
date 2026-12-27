@@ -1,0 +1,88 @@
+schema_version: "2.2"
+run:
+  seed: 20261224
+  adapter: "mock"
+  execution_backend: "local_mock"
+  artifact_store: "local"
+  orchestration_api_version: "1.0"
+  max_trials: 6
+  parallel_slots: 2
+  stopping_mode: "shadow"
+  output_dir: "runs"
+planner:
+  initial_templates: ["default", "robust", "physical_safe"]
+  enable_dynamic_supplement: true
+  max_new_trials_per_round: 2
+  clock_skew_abstain_threshold: 0.5
+  near_critical_margin_ps: 20.0
+  lookahead_margin_ps: 100.0
+  interaction_penalty_ratio: 0.25
+  power_risk_weight: 0.8
+  area_risk_weight: 0.4
+  physical_risk_weight: 20.0
+  uncertainty_risk_weight: 0.5
+rescue:
+  enabled: true
+  max_flows_per_trial: 1
+  allowed_actions: ["vt_swap", "sizing"]
+  reserve_area_pct: 0.5
+  reserve_power_pct: 0.5
+  max_cpu_hours: 0.01
+  max_wall_minutes: 0.1
+  max_disk_gb: 0.005
+models:
+  residual_quantile: 0.95
+  min_neighbor_confidence: 0.25
+  early_stop_probability: 0.99
+risk:
+  mode: "shadow"
+  post_route_enabled: true
+  stop_threshold: 0.8
+  min_confidence: 0.6
+  physical_drc_model_version: "mock-physical-drc-heuristic-v1"
+  static_ir_model_version: "mock-static-ir-heuristic-v1"
+  dynamic_ir_model_version: "mock-dynamic-ir-heuristic-v1"
+history:
+  enabled: false
+  backend: "jsonl"
+  store_path: "runs/history/residuals.jsonl"
+  override_dir: "runs/overrides"
+  auto_record: true
+  min_samples: 3
+  similarity_tau: 0.25
+  max_age_days: 3650
+  current_tool_version: "1.0.0"
+resources:
+  profile: "balanced"
+  max_run_disk_gb: 1.0
+  max_total_cpu_hours: 2.0
+  max_wall_minutes: 30
+  max_ram_gb: 4
+  max_parallel_trials: 2
+  max_dmsa_workers: 1
+  max_implementation_jobs: 0
+  max_extraction_jobs: 0
+  max_signoff_jobs: 0
+  max_machine_count: 1
+  max_cpu_cores: 2
+  license_tokens: {"mock": 1}
+  on_exhausted: "STOP_NEW_AND_FINISH_CURRENT"
+  retention_days: 7
+  history_db_max_gb: 0.5
+  preserve_on_cleanup: ["baseline", "incumbent", "verdict", "audit_logs"]
+repair:
+  allowed_methods: ["vt_swap", "sizing", "buffer_insertion", "delay_insertion", "slow_cell"]
+  excluded_regions: []
+  max_buffer_actions: 8
+  max_displacement_um: 20.0
+  max_setup_hold_margin_ps: 500.0
+ux:
+  progress_verbosity: "summary"
+  require_approval_for: ["enforce_stopping", "hard_contract_change", "global_override"]
+  support_bundle_max_mb: 100
+  support_bundle_include_raw_db: false
+upgrades:
+  active_policy_pack: "builtin-v1"
+  apply_to: "new_trials_only"
+  canary_trials: 1
+  allow_network: false

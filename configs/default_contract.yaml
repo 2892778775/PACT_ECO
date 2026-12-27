@@ -1,0 +1,27 @@
+schema_version: "2.0"
+contract_id: "clean_contract_v2"
+units: {time: "ps", area: "um2", power: "mW", length: "um"}
+scope:
+  timing_checks: ["setup", "hold"]
+  drc_checks: ["max_transition", "max_capacitance", "max_fanout"]
+  scenarios: "all_active"
+hard_constraints:
+  setup: {margin_ps: 0.0, tns_target_ps: 0.0, nvp_target: 0}
+  hold: {margin_ps: 0.0, tns_target_ps: 0.0, nvp_target: 0}
+  new_drc_violations_max: 0
+  area_increase_pct_max: 5.0
+  total_power_increase_pct_max: 5.0
+  leakage_power_increase_pct_max: 10.0
+  unresolved_eco_actions_max: 0
+  final_signoff_required: true
+selection_policy:
+  ordered_objectives:
+    - "hard_constraints_satisfied"
+    - "higher_min_setup_margin"
+    - "higher_min_hold_margin"
+    - "lower_total_power_increase"
+    - "lower_area_increase"
+    - "lower_physical_disruption"
+    - "lower_eco_flow_count"
+acceptance:
+  early_accept_by_model_allowed: false
