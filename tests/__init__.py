@@ -1,0 +1,1 @@
+"""PACT-ECO test suite."""
