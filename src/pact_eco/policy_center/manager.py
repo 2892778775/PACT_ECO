@@ -225,7 +225,7 @@ class PolicyPackManager:
         if state.candidate_pack is None or state.candidate_pack.split("@")[0] != pack_id:
             raise ConfigError(diagnostic(
                 "PACT-UPGRADE-209", "No matching candidate PolicyPack is available for promotion.",
-                evidence={"pack_id": pack.pack_id, "candidate_pack": state.candidate_pack}, owner="user",
+                evidence={"pack_id": pack_id, "candidate_pack": state.candidate_pack}, owner="user",
             ))
         if state.candidate_mode == "canary":
             results = [item for item in state.canary_results.values() if item.pack == state.candidate_pack]

@@ -215,8 +215,7 @@ class LocalOrchestrator:
         job = self._job(handle.job_id)
         if job.stage_index >= len(job.request.stages):
             return None
-        stage = job.request.stages[job.stage_index].model_copy(deep=True)
-        return stage
+        return job.request.stages[job.stage_index].model_copy(deep=True)
 
     def get_observation(self, handle: FlowHandle, checkpoint: str) -> FlowObservation:
         job = self._job(handle.job_id)
@@ -352,7 +351,7 @@ class LocalOrchestrator:
                 diagnostic(
                     "PACT-STATE-008",
                     f"Unknown flow job {job_id}; reconciliation is required.",
-                    recommended_actions=["Recover from persisted request and receipt records."],
+                    evidence={"job_id": handle.job_id},
                     owner="platform",
                 )
             )
@@ -365,7 +364,7 @@ class LocalOrchestrator:
                 diagnostic(
                     "PACT-STATE-009",
                     "Cannot execute an unknown-terminal flow; reconcile before retry.",
-                    evidence={"job_id": job.handle.job_id},
+                    evidence={"job_id": handle.job_id},
                     owner="platform",
                 )
             )
@@ -376,7 +375,7 @@ class LocalOrchestrator:
                 diagnostic(
                     "PACT-STATE-015",
                     f"Cannot execute from terminal status {job.handle.status}.",
-                    evidence={"job_id": job.handle.job_id},
+                    evidence={"job_id": handle.job_id},
                     owner="platform",
                 )
             )
