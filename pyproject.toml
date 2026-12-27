@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pact-eco"
+version = "0.1.0"
+description = "Parallel Adaptive Closure for One-Iteration Timing ECO - synthetic Mock MVP"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "Proprietary - synthetic research prototype"}
+dependencies = [
+  "pydantic>=2.7,<3",
+  "PyYAML>=6,<7",
+  "typer>=0.12,<1",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8,<9",
+  "pytest-cov>=5,<7",
+]
+
+[project.scripts]
+pact-eco = "pact_eco.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.coverage.run]
+source = ["pact_eco"]
+branch = true
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = true

@@ -1,0 +1,25 @@
+schema_version: "2.2"
+design_id: "synthetic_hold_conflict"
+synthetic: true
+units: {time: "ps", area: "um2", power: "mW", length: "um"}
+scenarios:
+  - {scenario_id: "func_ss", mode: "func", corner: "ss", active: true}
+  - {scenario_id: "func_ff", mode: "func", corner: "ff", active: true}
+baseline:
+  baseline_id: "baseline_hold_conflict_v1"
+  synthetic: true
+  area_um2: 800.0
+  total_power_mw: 12.0
+  leakage_power_mw: 2.0
+  drc_violations: {}
+endpoints:
+  - endpoint_id: "ep_hold_001"
+    shared_group: "driver_hold_001"
+    region: "R1"
+    scenario_slacks:
+      func_ss: {setup: -60.0, hold: 5.0}
+      func_ff: {setup: 25.0, hold: 30.0}
+    root_cause: {cell_delay: 0.65, net_delay: 0.15, input_slew: 0.10, clock_skew: 0.05, si_delta: 0.05}
+    physical: {congestion: 0.3, available_site: 0.8, displacement_risk: 0.1}
+mock_truth:
+  hold_residual_ps: -2.0

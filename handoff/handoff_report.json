@@ -1,0 +1,899 @@
+{
+  "created_at": "2026-12-27T11:07:20.323022+00:00",
+  "file_count": 147,
+  "files": [
+    {
+      "path": ".gitignore",
+      "redaction_count": 0,
+      "sha256": "24b2597e70e9d6d61660cf728f1fa4b96bbc5a0b17aa6236b7ec2bcade33473d",
+      "size_bytes": 112
+    },
+    {
+      "path": "M7_COMPANY_ONBOARDING.md",
+      "redaction_count": 0,
+      "sha256": "89f1e59c06537f6d542a39e6091f461f916396de8279198facf7f0fe1259ed53",
+      "size_bytes": 5983
+    },
+    {
+      "path": "PACT-ECO_SPEC.md",
+      "redaction_count": 32,
+      "sha256": "83c6db83574a1150b5964f857491ac18805f881c044addfd7d8850161417213c",
+      "size_bytes": 76640
+    },
+    {
+      "path": "README.md",
+      "redaction_count": 0,
+      "sha256": "71e6b33ac653cef3bd03eefe786de0e8bd08e65b21e4371803582bb9bf4518c1",
+      "size_bytes": 18944
+    },
+    {
+      "path": "configs/default_contract.yaml",
+      "redaction_count": 0,
+      "sha256": "d5c7150078965787aa80cb1b8336d83ea4f9850b9f902233ce74026bb9587109",
+      "size_bytes": 898
+    },
+    {
+      "path": "configs/default_run.yaml",
+      "redaction_count": 0,
+      "sha256": "15d6d151145d85715e0cf1a0c5189de1d7f46a4b4b1b6990694b12afb3784408",
+      "size_bytes": 2514
+    },
+    {
+      "path": "configs/isf_mapping.example.yaml",
+      "redaction_count": 0,
+      "sha256": "2ada81abf9c4807a3eca170679e4c31254c9fcef5963c0e65106d5fe6639d029",
+      "size_bytes": 1384
+    },
+    {
+      "path": "configs/policy_packs/local-buffer-calibration-v3/pack.yaml",
+      "redaction_count": 0,
+      "sha256": "5048976f4957f7fcdb8bd89446b48ba9a2bdb0a71fffacb9202de8af1e28644c",
+      "size_bytes": 491
+    },
+    {
+      "path": "configs/policy_packs/local-buffer-calibration-v3/residuals.yaml",
+      "redaction_count": 0,
+      "sha256": "fe5352b277e5d259503b9aaae79d4a3c934c4ee3b79a83d136701f7703b983f7",
+      "size_bytes": 68
+    },
+    {
+      "path": "configs/policy_packs/local-buffer-calibration-v3/stopping.yaml",
+      "redaction_count": 0,
+      "sha256": "955c6d89de1af7e16d6043f0a26637e32773b61d564f7dc6b219ea5ca2af1dac",
+      "size_bytes": 61
+    },
+    {
+      "path": "configs/policy_packs/local-buffer-calibration-v3/templates.yaml",
+      "redaction_count": 0,
+      "sha256": "d4598c0655175d70d43198b4042a2151889aabd9b2af74162cff8a68668b6437",
+      "size_bytes": 57
+    },
+    {
+      "path": "configs/trial_templates.yaml",
+      "redaction_count": 0,
+      "sha256": "9b0715707dddf2eb7afc19f5c5bd0d11685f1140324d38c9b0fea7bcc1cde596",
+      "size_bytes": 3845
+    },
+    {
+      "path": "fixtures/design_basic.yaml",
+      "redaction_count": 0,
+      "sha256": "d68851d708ccb860d02505a5a27212c03bf1bfdb39d3fbc4f8c8572ac1b31a22",
+      "size_bytes": 2170
+    },
+    {
+      "path": "fixtures/design_hold_conflict.yaml",
+      "redaction_count": 0,
+      "sha256": "651baf9008ba1de96bf27307f5ecf50e54809e3db80efb257b91053401d0823b",
+      "size_bytes": 861
+    },
+    {
+      "path": "fixtures/design_physical_fail.yaml",
+      "redaction_count": 0,
+      "sha256": "a7fe2a1aa19f700f2eff773cf9d260b35b91f18683d84410203d55eb2db107f3",
+      "size_bytes": 904
+    },
+    {
+      "path": "fixtures/history_seed.jsonl",
+      "redaction_count": 0,
+      "sha256": "e8471f34041aeb05ed6727054fd65de4578ed68b71ec11ff4f965d67b3160397",
+      "size_bytes": 1880
+    },
+    {
+      "path": "fixtures/mock_isf_trace.jsonl",
+      "redaction_count": 0,
+      "sha256": "0d65458ab2188b8664896e407d5e165581125ff7fd901df2958244b28e2d9455",
+      "size_bytes": 791
+    },
+    {
+      "path": "handoff/handoff_manifest.json",
+      "redaction_count": 0,
+      "sha256": "338f7bcd8410453f6d1e7b6703c87f0d685996e006bfd72e4154c08ad77c9365",
+      "size_bytes": 1418
+    },
+    {
+      "path": "pyproject.toml",
+      "redaction_count": 0,
+      "sha256": "6abb2ed1707d227d89496fcf552581b202f8abacceff593cfefcc08f8f8853dd",
+      "size_bytes": 791
+    },
+    {
+      "path": "src/pact_eco/__init__.py",
+      "redaction_count": 0,
+      "sha256": "d8483e30a2392e4ee46b6c83bf57df2b0434e28c8e0db1ff6d94e9058fe3d071",
+      "size_bytes": 172
+    },
+    {
+      "path": "src/pact_eco/adapters/__init__.py",
+      "redaction_count": 0,
+      "sha256": "a6d82fcd6657eb99ef00ef12bf16e197d533db38813cfbdb2e01befc23bb8e79",
+      "size_bytes": 245
+    },
+    {
+      "path": "src/pact_eco/adapters/base.py",
+      "redaction_count": 0,
+      "sha256": "9fee50962f196e3f52b530ba6d007668f79e27a5bca13d95c1388ee3fe95d079",
+      "size_bytes": 2514
+    },
+    {
+      "path": "src/pact_eco/adapters/mock_dmsa.py",
+      "redaction_count": 0,
+      "sha256": "19aea7f9ff8934de98bbaac0a15eb812ea6f2d84ff44ce6b665812ac0bb5e288",
+      "size_bytes": 4750
+    },
+    {
+      "path": "src/pact_eco/adapters/mock_implementation.py",
+      "redaction_count": 0,
+      "sha256": "e222f10ba6a17da6f43af4a9a4d9ae5097e9ccc7030a4d092f13dd549b87b099",
+      "size_bytes": 19733
+    },
+    {
+      "path": "src/pact_eco/adapters/mock_signoff.py",
+      "redaction_count": 0,
+      "sha256": "740c53a38af2a6dad5c3ca96dc4e7dc37ef4ae8fe057280522496bb94edf03d8",
+      "size_bytes": 3473
+    },
+    {
+      "path": "src/pact_eco/adapters/mock_truth.py",
+      "redaction_count": 0,
+      "sha256": "b882a3f75f0cadc20601eca28af7a059956d1296931090b35f6eb234878376b5",
+      "size_bytes": 2450
+    },
+    {
+      "path": "src/pact_eco/adapters/risk.py",
+      "redaction_count": 0,
+      "sha256": "e9ebf2ae2359b8008c856a26aaf314e5cc3155f320cbe658888be331a74abe2c",
+      "size_bytes": 6936
+    },
+    {
+      "path": "src/pact_eco/artifacts/__init__.py",
+      "redaction_count": 0,
+      "sha256": "aea26f3aae5906ba4b0c1c81585175fd435eb9779baf04acf1311036bcba4abe",
+      "size_bytes": 163
+    },
+    {
+      "path": "src/pact_eco/artifacts/local_store.py",
+      "redaction_count": 0,
+      "sha256": "c108a8a9cd35edab86ae8d0b50758380a1cf82bc5d5deb39f09c3a4d7fcd6327",
+      "size_bytes": 6839
+    },
+    {
+      "path": "src/pact_eco/artifacts/refs.py",
+      "redaction_count": 0,
+      "sha256": "0e884436943fb017af12598a31233bc166af5559c8eae8ec6886f64d9bd481de",
+      "size_bytes": 810
+    },
+    {
+      "path": "src/pact_eco/artifacts/resolver.py",
+      "redaction_count": 0,
+      "sha256": "0a106a5d25531827b6489cbda460637a49f79451f19a103a93af93e65519dda1",
+      "size_bytes": 1379
+    },
+    {
+      "path": "src/pact_eco/cli.py",
+      "redaction_count": 0,
+      "sha256": "a34755c241d7f7bce9de50c9047c695fc45a78c1c1d029b82b22e5c19a6be652",
+      "size_bytes": 28289
+    },
+    {
+      "path": "src/pact_eco/cli_m5.py",
+      "redaction_count": 0,
+      "sha256": "eac3d3d80c15f7c6afe25521235dc89dd946d1d5e37be74dfb7a43bbab0460f2",
+      "size_bytes": 10247
+    },
+    {
+      "path": "src/pact_eco/cli_m6.py",
+      "redaction_count": 0,
+      "sha256": "e9a4d3eb999b94ed81b2a1c9ede4deacccfd384502b57cf64e25fc3a873b6e3b",
+      "size_bytes": 8658
+    },
+    {
+      "path": "src/pact_eco/cli_m7.py",
+      "redaction_count": 0,
+      "sha256": "ad1d0f60b1b2f6499d3d37aefd2f00c3b2b31d83ab909f894faf7187797befab",
+      "size_bytes": 660
+    },
+    {
+      "path": "src/pact_eco/config.py",
+      "redaction_count": 0,
+      "sha256": "f0255eccdb7312ff48b5671c3eda934528cef41ffce91fa045d448acb31572f3",
+      "size_bytes": 2029
+    },
+    {
+      "path": "src/pact_eco/dmsa/__init__.py",
+      "redaction_count": 0,
+      "sha256": "68e932ff37c441e792d165689c382b86301bae07bdf21f87b88cb35712954b90",
+      "size_bytes": 234
+    },
+    {
+      "path": "src/pact_eco/dmsa/action_templates.py",
+      "redaction_count": 0,
+      "sha256": "ecb905c1dc9fe933ebfa7768a0372d0140af760cfd16f75aa75c5392c4da2c7e",
+      "size_bytes": 1406
+    },
+    {
+      "path": "src/pact_eco/dmsa/candidates.py",
+      "redaction_count": 0,
+      "sha256": "96a236f93e1651437cfbb2b65c81f10ae5ef75d52d40548b2dbe6aa11917d134",
+      "size_bytes": 11202
+    },
+    {
+      "path": "src/pact_eco/dmsa/combined_plan.py",
+      "redaction_count": 0,
+      "sha256": "f05c2b716623a31becbacb333b37f2d7fe9d2414d65e93963cb878302fbd9a99",
+      "size_bytes": 10919
+    },
+    {
+      "path": "src/pact_eco/dmsa/lookahead.py",
+      "redaction_count": 0,
+      "sha256": "3ae64fab78ab1fe8c8267b9b78f41af805af29982be60298b63452f7249330cb",
+      "size_bytes": 2484
+    },
+    {
+      "path": "src/pact_eco/errors.py",
+      "redaction_count": 0,
+      "sha256": "6c7f65a70fbbe804636aab60528c61825df1fb97b9e161a4d141771628fd819c",
+      "size_bytes": 2376
+    },
+    {
+      "path": "src/pact_eco/history/__init__.py",
+      "redaction_count": 0,
+      "sha256": "bb578abc5881416e2d9d559330b097005aa4791ca1ccc10db56d78c1afcd4599",
+      "size_bytes": 398
+    },
+    {
+      "path": "src/pact_eco/history/residuals.py",
+      "redaction_count": 0,
+      "sha256": "1983be24f3f66ad4529a4bf1f5ca13cd80cb1e6912e39a925820b4dd1544c0d6",
+      "size_bytes": 3717
+    },
+    {
+      "path": "src/pact_eco/history/store.py",
+      "redaction_count": 0,
+      "sha256": "92028c6e4c769838ea870b447a8358af64bddf0aa01845e08298eeadc6721b68",
+      "size_bytes": 5120
+    },
+    {
+      "path": "src/pact_eco/history/warm_start.py",
+      "redaction_count": 0,
+      "sha256": "cb224b0da77375509a60b4b82088704d4ef903660425dc0ac71532be3a777f08",
+      "size_bytes": 15462
+    },
+    {
+      "path": "src/pact_eco/metrics/__init__.py",
+      "redaction_count": 0,
+      "sha256": "20ef60784807fe2185e4736bb62c3f28691731a40160434b91e7e5179a6e3c59",
+      "size_bytes": 58
+    },
+    {
+      "path": "src/pact_eco/metrics/report.py",
+      "redaction_count": 0,
+      "sha256": "71d30cd1a404038ef19e1089f42438a14eee87de17e573f561a10ca71b042170",
+      "size_bytes": 9568
+    },
+    {
+      "path": "src/pact_eco/metrics/timing.py",
+      "redaction_count": 0,
+      "sha256": "94482bf52f30710af5113f01f4c3eac6c5b73944b9fb1bee5133c579b3014931",
+      "size_bytes": 1321
+    },
+    {
+      "path": "src/pact_eco/models/__init__.py",
+      "redaction_count": 0,
+      "sha256": "0574afbb34c3c9a1f83f12922b1b15f4e9cc02c19776b6e8cc9ad274a9eaea34",
+      "size_bytes": 1403
+    },
+    {
+      "path": "src/pact_eco/models/action.py",
+      "redaction_count": 0,
+      "sha256": "a341623d7ec8fc5b5506e30736f61f23b26a0332f230e306917873e1382c1032",
+      "size_bytes": 4093
+    },
+    {
+      "path": "src/pact_eco/models/base.py",
+      "redaction_count": 0,
+      "sha256": "206787dc8a283f434215531c8fd7bde5d0d828284cb9c92f40f222aaf86a782c",
+      "size_bytes": 416
+    },
+    {
+      "path": "src/pact_eco/models/config.py",
+      "redaction_count": 0,
+      "sha256": "464dbc75308ed2acd65689b76fbe9cdcb12539287e968b6c20dce59bc5954a76",
+      "size_bytes": 8174
+    },
+    {
+      "path": "src/pact_eco/models/contract.py",
+      "redaction_count": 0,
+      "sha256": "d02b30e430fab20163ea448cac270ea2ddafab72c67a8d9d82755a283c8053a5",
+      "size_bytes": 3008
+    },
+    {
+      "path": "src/pact_eco/models/events.py",
+      "redaction_count": 0,
+      "sha256": "b54c937521a120891134ab8e9195248ea8cc4f7a4262fbcb3f7809f65a39227f",
+      "size_bytes": 1438
+    },
+    {
+      "path": "src/pact_eco/models/history.py",
+      "redaction_count": 0,
+      "sha256": "4d0a0c87576f14cf9c1f7d3cb69ba1f063b40ca578ad77fc22f6d713b2fd68b9",
+      "size_bytes": 1515
+    },
+    {
+      "path": "src/pact_eco/models/isf.py",
+      "redaction_count": 0,
+      "sha256": "4d4b3551be183c99f0a1511b388378b977d3e79296cdc32c7865da6801e2815e",
+      "size_bytes": 1348
+    },
+    {
+      "path": "src/pact_eco/models/manifest.py",
+      "redaction_count": 0,
+      "sha256": "9367ce2bbfdb284ac2f7c243e1b6de7f9c6cb22a71518299ff8e6755fc41dfa9",
+      "size_bytes": 4863
+    },
+    {
+      "path": "src/pact_eco/models/orchestration.py",
+      "redaction_count": 0,
+      "sha256": "985a1816646975f4dd9b2cb34bcd0c26739eaff3877167e79c619b7ed5833413",
+      "size_bytes": 2372
+    },
+    {
+      "path": "src/pact_eco/models/policy.py",
+      "redaction_count": 0,
+      "sha256": "eea5a43b74c4ea4b1470cd57990dc05c60c7b3fa9e58f2d409378a4356a47da1",
+      "size_bytes": 4998
+    },
+    {
+      "path": "src/pact_eco/models/qor.py",
+      "redaction_count": 0,
+      "sha256": "9d27702e631e6fffb4eb67ea1ce4c114439541872d8790d4a8134b1bc6117071",
+      "size_bytes": 3598
+    },
+    {
+      "path": "src/pact_eco/models/risk.py",
+      "redaction_count": 0,
+      "sha256": "0226b4f7f8a1c43a29e4cf3c68b705991596191f805ebd7367ec9c58b91adc4d",
+      "size_bytes": 2352
+    },
+    {
+      "path": "src/pact_eco/models/trial.py",
+      "redaction_count": 0,
+      "sha256": "85d957105e8c9496c84c2904e079608f8d45b43a2a2d1c63c957d93e4ba6fa89",
+      "size_bytes": 12962
+    },
+    {
+      "path": "src/pact_eco/ops/__init__.py",
+      "redaction_count": 0,
+      "sha256": "f2894b37239546ca19456f6adf1fc3b1f388adaeac99ec380fb15206416cd7f0",
+      "size_bytes": 67
+    },
+    {
+      "path": "src/pact_eco/ops/diagnostics.py",
+      "redaction_count": 0,
+      "sha256": "d6ff6183bf0967c08b01726d4d2451669ac3488f48d15e3794151a873d79ed5b",
+      "size_bytes": 1421
+    },
+    {
+      "path": "src/pact_eco/ops/events.py",
+      "redaction_count": 0,
+      "sha256": "e8701b3fae38c07a8a1a33f88120666bc983b39761db4d77f9290ac4d08ea7f5",
+      "size_bytes": 1579
+    },
+    {
+      "path": "src/pact_eco/ops/handoff.py",
+      "redaction_count": 0,
+      "sha256": "bdede90b8c39df4824951658d21c4728daeacb79926913501720f22693959ecd",
+      "size_bytes": 7838
+    },
+    {
+      "path": "src/pact_eco/ops/maintenance.py",
+      "redaction_count": 0,
+      "sha256": "22d4e0e6ebbe3d4d04712f9be2bed1a6afd926a303e95ea21b8f91f0bb8369d4",
+      "size_bytes": 11290
+    },
+    {
+      "path": "src/pact_eco/ops/recovery.py",
+      "redaction_count": 0,
+      "sha256": "38a8c78f80899d8cb20295931563d1d6e7fc5a507c411ffbfd837e56ce1c8bf2",
+      "size_bytes": 8344
+    },
+    {
+      "path": "src/pact_eco/ops/security.py",
+      "redaction_count": 0,
+      "sha256": "f7690ce737f2002c420df7aafda9b536ad0ef1f70241c78b669b0dfffb481d12",
+      "size_bytes": 3841
+    },
+    {
+      "path": "src/pact_eco/orchestration/__init__.py",
+      "redaction_count": 0,
+      "sha256": "0e6802e0c644353d8c7faf1a6af06d99c1b137a472145b356e5605d20e1b32ab",
+      "size_bytes": 309
+    },
+    {
+      "path": "src/pact_eco/orchestration/base.py",
+      "redaction_count": 0,
+      "sha256": "80606e5b4a202dceb34dd0598e3e837d0a4d1303b970ac88890cf07f0c6f6bcd",
+      "size_bytes": 1266
+    },
+    {
+      "path": "src/pact_eco/orchestration/contract_tests.py",
+      "redaction_count": 0,
+      "sha256": "9065378181bff1c4d6615861cc1bf7fe6a1102a8db434ca04e5ba66a59930965",
+      "size_bytes": 1987
+    },
+    {
+      "path": "src/pact_eco/orchestration/isf.py",
+      "redaction_count": 0,
+      "sha256": "041886a3fdd42b9dcdf3aa4feb969d564c64f969adbefff54378bc9078e7a95f",
+      "size_bytes": 1727
+    },
+    {
+      "path": "src/pact_eco/orchestration/local.py",
+      "redaction_count": 0,
+      "sha256": "f85e366030f983b1abc062a68308ed4702b3c308d87a9917e3a602f58e6e1a1d",
+      "size_bytes": 16087
+    },
+    {
+      "path": "src/pact_eco/orchestration/mapping.py",
+      "redaction_count": 0,
+      "sha256": "44ade8deb3cd98f34eddb5f012942afb7b522e8bbe1c56c805ccec677b50a457",
+      "size_bytes": 3658
+    },
+    {
+      "path": "src/pact_eco/orchestration/mock_isf.py",
+      "redaction_count": 0,
+      "sha256": "640323d89eddc537adbb45204657f43a98927b999294a951dd1fb4f8e9a9a44c",
+      "size_bytes": 5917
+    },
+    {
+      "path": "src/pact_eco/overrides/__init__.py",
+      "redaction_count": 0,
+      "sha256": "347ccf23af0d7c27da8d4168eb23544b5d6cfb472dafad3bdc2f0d7721848a27",
+      "size_bytes": 59
+    },
+    {
+      "path": "src/pact_eco/overrides/manager.py",
+      "redaction_count": 0,
+      "sha256": "5887ad6d17f46aab249c8ce6a2c743cdb978f214ae0f2238b35afea61d823c28",
+      "size_bytes": 10386
+    },
+    {
+      "path": "src/pact_eco/overrides/scope.py",
+      "redaction_count": 0,
+      "sha256": "9f01ca4f03b6be21d252e334626c36a68c84028f09f50e9eae4f6cc5a3d77a67",
+      "size_bytes": 1631
+    },
+    {
+      "path": "src/pact_eco/overrides/validator.py",
+      "redaction_count": 0,
+      "sha256": "d585b929afce9090a9b29c3cba21d6910492bf628d81994c2220686898ba1ce8",
+      "size_bytes": 2339
+    },
+    {
+      "path": "src/pact_eco/planner/__init__.py",
+      "redaction_count": 0,
+      "sha256": "c50c32e2348d5baec60b0c08713b1ab66333457a8df433fa66560e6d10f3e523",
+      "size_bytes": 333
+    },
+    {
+      "path": "src/pact_eco/planner/feasibility.py",
+      "redaction_count": 0,
+      "sha256": "da9dd7761ff6d1c55f6f50908b62b2591bfd711ca7ffda243187db17d287afa2",
+      "size_bytes": 2457
+    },
+    {
+      "path": "src/pact_eco/planner/portfolio.py",
+      "redaction_count": 0,
+      "sha256": "9a3f159e99946063f16c2ab8451da387995d54a298462067c028769f477955b3",
+      "size_bytes": 8373
+    },
+    {
+      "path": "src/pact_eco/planner/scheduler.py",
+      "redaction_count": 0,
+      "sha256": "bcd485dd6da1d1e3a0917689fff84a541297420d7d5c2d5858f5e84a37da928c",
+      "size_bytes": 3016
+    },
+    {
+      "path": "src/pact_eco/planner/templates.py",
+      "redaction_count": 0,
+      "sha256": "07b967b0016abc8afffb83732929b0c8b73bb1b64a5625b0ad80a70c46c958a9",
+      "size_bytes": 6297
+    },
+    {
+      "path": "src/pact_eco/policy_center/__init__.py",
+      "redaction_count": 0,
+      "sha256": "998243aa2ae5d4d594570d92b6c7ef5bc180807d0a990ae1c0b9c65f2e40e05a",
+      "size_bytes": 196
+    },
+    {
+      "path": "src/pact_eco/policy_center/manager.py",
+      "redaction_count": 0,
+      "sha256": "34cbebdabb82f6d63394adb0895a92dce9858a423c48504747ac64590cc741a7",
+      "size_bytes": 15682
+    },
+    {
+      "path": "src/pact_eco/replay/__init__.py",
+      "redaction_count": 0,
+      "sha256": "f771c11e724225ed5a7f38443473bc7b41b7ccfb8222ebf0d03ed96141917846",
+      "size_bytes": 151
+    },
+    {
+      "path": "src/pact_eco/replay/service.py",
+      "redaction_count": 0,
+      "sha256": "0bf06bfcda063b4ffdf3d729ffbd0b90b8256eb7abdd1a0c83ffbc3950818e37",
+      "size_bytes": 19343
+    },
+    {
+      "path": "src/pact_eco/resources/__init__.py",
+      "redaction_count": 0,
+      "sha256": "ce6752aee7392d681e712f30f5eab8f4607fb47487237d608fc1a421d72b4653",
+      "size_bytes": 516
+    },
+    {
+      "path": "src/pact_eco/resources/estimator.py",
+      "redaction_count": 0,
+      "sha256": "d1c7c6f751188520d2d9301b5f68b1e9a97fc89c72d3bcf2984f61a5e5e0719a",
+      "size_bytes": 6908
+    },
+    {
+      "path": "src/pact_eco/resources/leases.py",
+      "redaction_count": 0,
+      "sha256": "f204b6f7431f3c318c57fc8fec4323c00dc08f03d38b84f87e09fdee2d9f8f2b",
+      "size_bytes": 7421
+    },
+    {
+      "path": "src/pact_eco/resources/retention.py",
+      "redaction_count": 0,
+      "sha256": "24b2da17d20989b711e5086fc6837322b8d89c89f1642afa7da11907d5a62e86",
+      "size_bytes": 2109
+    },
+    {
+      "path": "src/pact_eco/resources/scheduler.py",
+      "redaction_count": 0,
+      "sha256": "55c3a90a64eb7ea8d8f7a1151672d69af804372cf478fa18ab3091c4f16c29fe",
+      "size_bytes": 5584
+    },
+    {
+      "path": "src/pact_eco/runner.py",
+      "redaction_count": 0,
+      "sha256": "591aa14b37446f2ab50353d69e30ba6234f425e5bb4460da6c7721df3aec4ee0",
+      "size_bytes": 54972
+    },
+    {
+      "path": "src/pact_eco/stopping/__init__.py",
+      "redaction_count": 0,
+      "sha256": "f9f216115071313a1c5cee76b4dc0696fc9047821ad590b4a6292c8751c272c9",
+      "size_bytes": 388
+    },
+    {
+      "path": "src/pact_eco/stopping/policy.py",
+      "redaction_count": 0,
+      "sha256": "33ffdffcff9854aff0630fec30fa23f093b982aa00b0aaf345574925fe4701a6",
+      "size_bytes": 3426
+    },
+    {
+      "path": "src/pact_eco/stopping/predictor.py",
+      "redaction_count": 0,
+      "sha256": "6067d8c3358020671565c2bd2a82b094f3b75585aa4bb689eb6f54ba04910277",
+      "size_bytes": 3554
+    },
+    {
+      "path": "src/pact_eco/stopping/rescue.py",
+      "redaction_count": 0,
+      "sha256": "a6babcd6ac3edc5091756a1306c9acadca7f3fec98768f4ef4399334000aff49",
+      "size_bytes": 4865
+    },
+    {
+      "path": "src/pact_eco/utils/__init__.py",
+      "redaction_count": 0,
+      "sha256": "030d8ddfab2184b5ea290a69b3b19041e457467d3108c628c4fe131a26c5c6eb",
+      "size_bytes": 324
+    },
+    {
+      "path": "src/pact_eco/utils/ids.py",
+      "redaction_count": 0,
+      "sha256": "2323567b790768902bfafbd2210613ad893de6983280c6d639cbf984ad50d0c6",
+      "size_bytes": 717
+    },
+    {
+      "path": "src/pact_eco/utils/jsonl.py",
+      "redaction_count": 0,
+      "sha256": "2418e0cf53249749eae6ecffe5363f541221f3a1a2c14c1cde6cdd3d95f28bb6",
+      "size_bytes": 1038
+    },
+    {
+      "path": "src/pact_eco/utils/seed.py",
+      "redaction_count": 0,
+      "sha256": "8d532c26037b626364a5dc58612f591b68e984e1666c4a97fa58aa205aee661c",
+      "size_bytes": 377
+    },
+    {
+      "path": "src/pact_eco/utils/weighted_stats.py",
+      "redaction_count": 0,
+      "sha256": "2a4b8aac3207d5f3dba21a7f7bebc5f66c536f77ef917b0d4a95eff9171a62cc",
+      "size_bytes": 1303
+    },
+    {
+      "path": "src/pact_eco/verifier/__init__.py",
+      "redaction_count": 0,
+      "sha256": "09e10426cfb66c23191881fa0ecc45645ba6dee7ab8d310f93902b069e09e29b",
+      "size_bytes": 402
+    },
+    {
+      "path": "src/pact_eco/verifier/common.py",
+      "redaction_count": 0,
+      "sha256": "86303a25bb0e2653aca02e383a17150aceee76b4f9e12f44d2632d6a46816155",
+      "size_bytes": 619
+    },
+    {
+      "path": "src/pact_eco/verifier/incumbent.py",
+      "redaction_count": 0,
+      "sha256": "83e478c9221f02b4ef54b0a43d29736a294d06ef3964bf390ef177ab4117a75f",
+      "size_bytes": 2876
+    },
+    {
+      "path": "src/pact_eco/verifier/rollback.py",
+      "redaction_count": 0,
+      "sha256": "61152e64c2c309cb06af839dd7844f643538a04709d217973c2825ad981dd6cf",
+      "size_bytes": 1194
+    },
+    {
+      "path": "src/pact_eco/verifier/verifier.py",
+      "redaction_count": 0,
+      "sha256": "c1f0299969245d07844c2529836e0ccb6c7bc64419de9da8fdb7d836b32f181c",
+      "size_bytes": 5387
+    },
+    {
+      "path": "tests/__init__.py",
+      "redaction_count": 0,
+      "sha256": "800e58a90955e0ee63aa1ef417f2cf439c262e80385858ecd70087ade11287ea",
+      "size_bytes": 27
+    },
+    {
+      "path": "tests/conftest.py",
+      "redaction_count": 0,
+      "sha256": "1f1f3c3e8201f0ce6d77638239dc656947e9405352ce14431b811938aac9ef97",
+      "size_bytes": 1335
+    },
+    {
+      "path": "tests/golden/test_g01_g07.py",
+      "redaction_count": 0,
+      "sha256": "6e9eb0660afb43f94b6568803b9d4772ac051c908f028978a337bcbfa74ad511",
+      "size_bytes": 5229
+    },
+    {
+      "path": "tests/golden/test_g15_g35_isolation.py",
+      "redaction_count": 0,
+      "sha256": "b2fc1fde21676336f3e97999acd66eaf59e43f7c6a8751ff25b5fc2fc6ba8976",
+      "size_bytes": 3316
+    },
+    {
+      "path": "tests/integration/test_cli.py",
+      "redaction_count": 0,
+      "sha256": "a7cfaab9f56e037905971457a1a6c764eb916355873786c84adff5b8612425e5",
+      "size_bytes": 3055
+    },
+    {
+      "path": "tests/integration/test_m2_cli.py",
+      "redaction_count": 0,
+      "sha256": "b32cba741994368421b0afdd60d8be36a0924ec76c7cfb714aa388cb14711600",
+      "size_bytes": 4199
+    },
+    {
+      "path": "tests/integration/test_m2_determinism_backends.py",
+      "redaction_count": 0,
+      "sha256": "2cca1b709a6abf13023890d2a80f1f3a881f02b376d8fc77e56ff58120e46672",
+      "size_bytes": 3933
+    },
+    {
+      "path": "tests/integration/test_m2_recovery.py",
+      "redaction_count": 0,
+      "sha256": "af6a229c2bba429cc7b7121defb8718f07e29d9fdd0d67b2b969cd0f30a9d898",
+      "size_bytes": 2662
+    },
+    {
+      "path": "tests/integration/test_m3_cli.py",
+      "redaction_count": 0,
+      "sha256": "f9491cc961eef9875e71057110b510d8102dec21c63748ea205b90b6d727d0bc",
+      "size_bytes": 1446
+    },
+    {
+      "path": "tests/integration/test_m3_portfolio.py",
+      "redaction_count": 0,
+      "sha256": "eafdbe07b183553b4598d1a8e9299d4d9f905f0c7b94c1fb896833eb11933055",
+      "size_bytes": 4736
+    },
+    {
+      "path": "tests/integration/test_m4_checkpoint_rescue.py",
+      "redaction_count": 0,
+      "sha256": "3184fb6141a8e30684a853195de30bf676cac2aca2059769ab8ebfacc6818d59",
+      "size_bytes": 9718
+    },
+    {
+      "path": "tests/integration/test_m4_cli.py",
+      "redaction_count": 0,
+      "sha256": "bb38e082670b16942a804e43b8f57fd186fdd161175db9d49c55ef39022c8de1",
+      "size_bytes": 2188
+    },
+    {
+      "path": "tests/integration/test_m5_auto_record.py",
+      "redaction_count": 0,
+      "sha256": "c5b9de8788a28c82fb5503edd5f1eff2a698d56ca24f5d6f4a4c7d0693493a53",
+      "size_bytes": 2134
+    },
+    {
+      "path": "tests/integration/test_m5_cli.py",
+      "redaction_count": 0,
+      "sha256": "24b04e0a3cd709462cd3d4a4c6fc1a1e498b66606bb6981dc22cc70fc3bde722",
+      "size_bytes": 4676
+    },
+    {
+      "path": "tests/integration/test_m6_cli.py",
+      "redaction_count": 0,
+      "sha256": "64837999c716050986d3bbf73e1919a4662b27a4eb76849704b21b26e75a989d",
+      "size_bytes": 5501
+    },
+    {
+      "path": "tests/integration/test_m6_handoff.py",
+      "redaction_count": 0,
+      "sha256": "5add0f0274b93a1e478565faf3b3aa76fccdca606df6472737a7a51633dad81b",
+      "size_bytes": 3586
+    },
+    {
+      "path": "tests/integration/test_m7_mapping.py",
+      "redaction_count": 1,
+      "sha256": "f82f8d111c38a12b0f5f333bb034fd5e5862a9b21a30730abcd5c2af49a6f83b",
+      "size_bytes": 4620
+    },
+    {
+      "path": "tests/integration/test_risk_gates.py",
+      "redaction_count": 0,
+      "sha256": "2b57569f170be234903181347e58946ff37d452635bec0391a639c8b263240fa",
+      "size_bytes": 11768
+    },
+    {
+      "path": "tests/integration/test_source_boundaries.py",
+      "redaction_count": 0,
+      "sha256": "22bf59e205546a5148159b41e01fef3931c240bb31a4f05ad1f536de94d012c7",
+      "size_bytes": 934
+    },
+    {
+      "path": "tests/m2_helpers.py",
+      "redaction_count": 0,
+      "sha256": "edc19a6aaa485beb999624b8ce103a1f6f4fca7f2db2d80ce108a63a1f9cdb7d",
+      "size_bytes": 850
+    },
+    {
+      "path": "tests/m3_helpers.py",
+      "redaction_count": 0,
+      "sha256": "3961f1c075457c7a62a3eb390afd050ff74145f771660f4278b8c3507e131157",
+      "size_bytes": 311
+    },
+    {
+      "path": "tests/m5_helpers.py",
+      "redaction_count": 0,
+      "sha256": "cf352698d500877a033329bbae8a7bc8ffe74a20be7842895b0990a1df0f6554",
+      "size_bytes": 2141
+    },
+    {
+      "path": "tests/unit/test_config_and_policies.py",
+      "redaction_count": 0,
+      "sha256": "e93e3de2cf2a2f9ac1b6bdb81bb1abe58059aa130b26b0dd719810a3a9968bb5",
+      "size_bytes": 4880
+    },
+    {
+      "path": "tests/unit/test_determinism.py",
+      "redaction_count": 0,
+      "sha256": "6a4c08338c3bb718b4283625e8642386f7b3bfa9b3ad32e9a02954c798ddf20d",
+      "size_bytes": 1576
+    },
+    {
+      "path": "tests/unit/test_m2_artifacts.py",
+      "redaction_count": 0,
+      "sha256": "ea8e4411fcc1931b8a67dee795c05e5f3397bfe5da6cc34949ce88b3e36a0f81",
+      "size_bytes": 1865
+    },
+    {
+      "path": "tests/unit/test_m2_execution_verifier.py",
+      "redaction_count": 0,
+      "sha256": "ca95d08fa448f28a0b9bc08106e520f7fab178f5c652bd6d1f30f604315e8720",
+      "size_bytes": 5685
+    },
+    {
+      "path": "tests/unit/test_m2_orchestration.py",
+      "redaction_count": 0,
+      "sha256": "c12a285a12add18eeaaaf7b560aa1b2c9fb79f03c7719fa0e0597f6fd882c769",
+      "size_bytes": 4537
+    },
+    {
+      "path": "tests/unit/test_m3_templates_resources.py",
+      "redaction_count": 0,
+      "sha256": "bf8063d039efd6908e48a9fc8a69ac890025eab1d445c3c2e806ea1147e235cb",
+      "size_bytes": 4830
+    },
+    {
+      "path": "tests/unit/test_m4_stopping_policy.py",
+      "redaction_count": 0,
+      "sha256": "3b7a9bb091a8fc4a744286145299c06e1e8bc45f8162a2ab77de2c182122497b",
+      "size_bytes": 3935
+    },
+    {
+      "path": "tests/unit/test_m5_history_warm_start.py",
+      "redaction_count": 0,
+      "sha256": "64128cad19cc737b72c14193a672314ca8486f6efa4e15140cad5f6d9d6b3402",
+      "size_bytes": 7107
+    },
+    {
+      "path": "tests/unit/test_m5_overrides.py",
+      "redaction_count": 0,
+      "sha256": "aec4ed728e610dadfb6a214b58e9ea667b97d69a8fa450d1765410963cd40e60",
+      "size_bytes": 6848
+    },
+    {
+      "path": "tests/unit/test_m6_isf_capability.py",
+      "redaction_count": 0,
+      "sha256": "0f9861bef2048b3a5516d86987a3c12e68ce4358cadb6f619e98d1cf45658e71",
+      "size_bytes": 994
+    },
+    {
+      "path": "tests/unit/test_m6_maintenance.py",
+      "redaction_count": 0,
+      "sha256": "31c9f29a9df31bdf02231175856f1e1d95b0f7177f2ea16f4b8a56333ab0ffb4",
+      "size_bytes": 4159
+    },
+    {
+      "path": "tests/unit/test_m6_policy_packs.py",
+      "redaction_count": 0,
+      "sha256": "0cceb818558a37fba788ec86bb69f203fb1b99867a0728c3063c8a09da99366b",
+      "size_bytes": 4819
+    },
+    {
+      "path": "tests/unit/test_m6_replay.py",
+      "redaction_count": 0,
+      "sha256": "388a102db12fefeaf4250302120599f925cb662ad6146122a6f1878f5f60f740",
+      "size_bytes": 4283
+    },
+    {
+      "path": "tests/unit/test_schemas.py",
+      "redaction_count": 0,
+      "sha256": "ef376e5d118bbb0dc390382d0124267765aae2eb24b40d2ac402a1b93e544e4a",
+      "size_bytes": 2395
+    },
+    {
+      "path": "tests/unit/test_trial_state.py",
+      "redaction_count": 0,
+      "sha256": "9c8478ce981d8968075e60d56851d890b3aaa9e6096d716d6faacf451118217c",
+      "size_bytes": 2591
+    }
+  ],
+  "handoff_version": "1.0",
+  "redaction_count": 33,
+  "redaction_failure_count": 0,
+  "reproduction": {
+    "contract_test": "pact-eco orchestrator contract-test --backend mock_isf",
+    "install": "python -m pip install -e .[dev]",
+    "mock_run": "pact-eco run --manifest fixtures/design_basic.yaml --config configs/default_run.yaml --contract configs/default_contract.yaml --templates configs/trial_templates.yaml",
+    "tests": "python -m pytest"
+  },
+  "sensitive_data_included": false,
+  "synthetic": true
+}

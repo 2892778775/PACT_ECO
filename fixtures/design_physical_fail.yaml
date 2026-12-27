@@ -1,0 +1,25 @@
+schema_version: "2.2"
+design_id: "synthetic_physical_fail"
+synthetic: true
+units: {time: "ps", area: "um2", power: "mW", length: "um"}
+scenarios:
+  - {scenario_id: "func_ss", mode: "func", corner: "ss", active: true}
+  - {scenario_id: "func_ff", mode: "func", corner: "ff", active: true}
+baseline:
+  baseline_id: "baseline_physical_fail_v1"
+  synthetic: true
+  area_um2: 600.0
+  total_power_mw: 8.0
+  leakage_power_mw: 1.5
+  drc_violations: {}
+endpoints:
+  - endpoint_id: "ep_physical_001"
+    shared_group: "driver_physical_001"
+    region: "R7"
+    scenario_slacks:
+      func_ss: {setup: -100.0, hold: 45.0}
+      func_ff: {setup: 15.0, hold: 40.0}
+    root_cause: {cell_delay: 0.10, net_delay: 0.65, input_slew: 0.15, clock_skew: 0.05, si_delta: 0.05}
+    physical: {congestion: 0.95, available_site: 0.05, displacement_risk: 0.95}
+mock_truth:
+  implementation_failure: "buffer_legalization_failure"
